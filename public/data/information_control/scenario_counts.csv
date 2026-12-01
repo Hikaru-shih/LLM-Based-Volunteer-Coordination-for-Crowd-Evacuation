@@ -1,0 +1,9 @@
+scenario,geometry_only,length_control,calibrated_forecast
+B2_M1,15,11,0
+B2_M4,12,14,0
+B3_M1,15,20,0
+B3_M4,20,16,13
+B4_M1,20,20,0
+B4_M4,19,7,0
+B5_M1,20,18,20
+B5_M4,20,10,20

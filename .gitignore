@@ -140,3 +140,9 @@ __pycache__/
 /.vscode/
 /research/s5/datasets/
 /experiment_records/.notebook.lock
+
+# Public repository: keep process records and internal tools local.
+/experiment_records/
+/research/
+/tools/*
+!/tools/analyze_public_results.py
